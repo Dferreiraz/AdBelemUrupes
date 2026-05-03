@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AD Vila Urupês — Assembleia de Deus</title>
+  <link rel="stylesheet" href="./src/styles/style.css" />
+</head>
+<body>
+
+<!-- ================================================
+     NAVBAR
+     ================================================ -->
+<nav>
+  <div class="nav-logo" data-page="home">AD <span>Vila Urupês</span></div>
+
+  <div class="nav-links">
+    <span class="nav-link" data-page="home">Home</span>
+    <span class="nav-link" data-page="credo">Nosso Credo</span>
+    <span class="nav-link" data-page="pastor">Pastor Presidente</span>
+    <span class="nav-link" data-page="pastores">Pastores</span>
+    <span class="nav-link" data-page="noticias">Notícias</span>
+    <span class="nav-link" data-page="contato">Contato</span>
+    <span class="btn-live">Culto ao Vivo</span>
+  </div>
+
+  <div class="nav-hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu">
+  <span class="nav-link" data-page="home">Home</span>
+  <span class="nav-link" data-page="credo">Nosso Credo</span>
+  <span class="nav-link" data-page="pastor">Pastor Presidente</span>
+  <span class="nav-link" data-page="pastores">Pastores</span>
+  <span class="nav-link" data-page="noticias">Notícias</span>
+  <span class="nav-link" data-page="contato">Contato</span>
+  <span class="btn-live">Culto ao Vivo</span>
+  <span id="menu-close" style="margin-top:20px;font-family:'DM Sans',sans-serif;font-size:0.8rem;color:rgba(255,255,255,0.4);cursor:pointer;">✕ Fechar</span>
+</div>
+
+<!-- ================================================
+     PAGE: HOME
+     ================================================ -->
+<section id="page-home" class="page">
+
+  <!-- Hero -->
+  <div class="home-hero">
+    <div class="hero-cross">✝</div>
+    <div class="hero-content">
+      <p class="section-label">Uma família em Cristo</p>
+      <h1 class="hero-title">Bem-vindo à<br><em>Assembleia de Deus</em><br>Vila Urupês</h1>
+      <p class="hero-subtitle">Um lugar de fé, comunhão e esperança. Venha viver o propósito de Deus conosco.</p>
+      <div class="hero-buttons">
+        <span class="btn btn-primary">Assistir culto ao vivo</span>
+        <span class="btn btn-outline" data-page="noticias">Ver programação</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Verse Strip -->
+  <div class="verse-strip">
+    <p>"Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito..." — João 3:16</p>
+  </div>
+
+  <!-- Live Stream -->
+  <div class="live-section">
+    <div class="live-video-placeholder">
+      <div class="play-btn">
+        <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+      </div>
+      <span>Transmissão ao vivo • Domingos e Quartas</span>
+    </div>
+    <div class="live-content">
+      <p class="section-label">Transmissão Online</p>
+      <h2>Acompanhe nossos cultos ao vivo</h2>
+      <p>Não importa onde você esteja, junte-se à nossa família através das nossas transmissões ao vivo todos os domingos e quartas-feiras.</p>
+      <span class="btn btn-primary">▶ Assistir agora</span>
+    </div>
+  </div>
+
+  <!-- News -->
+  <div class="news-section">
+    <div class="section-header">
+      <div>
+        <p class="section-label">Acontecimentos</p>
+        <h2>Últimas notícias</h2>
+      </div>
+      <span class="see-all" data-page="noticias">Ver todas as notícias →</span>
+    </div>
+    <div class="news-grid">
+      <div class="news-card" data-page="noticias">
+        <div class="news-card-img">
+          <div class="news-card-img-pattern"></div>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span class="news-tag">Comunidade</span>
+            <span class="news-date">11 Jun 2025</span>
+          </div>
+          <h3>Batismo nas Águas: Uma nova vida em Cristo</h3>
+          <p>Celebramos no último domingo o batismo de 20 novos irmãos que decidiram...</p>
+          <span class="read-more">Ler mais →</span>
+        </div>
+      </div>
+      <div class="news-card" data-page="noticias">
+        <div class="news-card-img" style="background: var(--navy-mid);">
+          <div class="news-card-img-pattern"></div>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span class="news-tag">Jovens</span>
+            <span class="news-date">7 Jun 2025</span>
+          </div>
+          <h3>Inscrições abertas para o Retiro UMADU</h3>
+          <p>Participe de três dias de imersão espiritual, faça comunhão no nosso retiro anual...</p>
+          <span class="read-more">Ler mais →</span>
+        </div>
+      </div>
+      <div class="news-card" data-page="noticias">
+        <div class="news-card-img" style="background: #1b3a5c;">
+          <div class="news-card-img-pattern"></div>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span class="news-tag">Social</span>
+            <span class="news-date">5 Jun 2025</span>
+          </div>
+          <h3>Projeto Dorcas: Arrecadação de cestas básicas</h3>
+          <p>Nessa missão visitamos 50 famílias da nossa comunidade com mantimentos...</p>
+          <span class="read-more">Ler mais →</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Schedule -->
+  <div class="schedule-section">
+    <p class="section-label" style="text-align:center;">Nossa agenda</p>
+    <h2>Programação da semana</h2>
+    <div class="schedule-grid">
+      <div class="schedule-item">
+        <div class="sched-day">Dom</div>
+        <div class="sched-info">
+          <div class="sched-title">Escola Bíblica Dominical</div>
+          <div class="sched-time">09h00</div>
+          <div class="sched-desc">Estudo aprofundado da Palavra para todas as idades.</div>
+        </div>
+      </div>
+      <div class="schedule-item highlight">
+        <div class="sched-day">Dom</div>
+        <div class="sched-info">
+          <div class="sched-title">Culto da Família</div>
+          <div class="sched-time">18h00</div>
+          <div class="sched-desc">Celebração principal com louvor e ministração.</div>
+        </div>
+      </div>
+      <div class="schedule-item">
+        <div class="sched-day">Ter</div>
+        <div class="sched-info">
+          <div class="sched-title">Culto de Oração e Doutrina</div>
+          <div class="sched-time">19h30</div>
+          <div class="sched-desc">Um tempo de clamor e ensinamento doutrinário.</div>
+        </div>
+      </div>
+      <div class="schedule-item">
+        <div class="sched-day">Sáb</div>
+        <div class="sched-info">
+          <div class="sched-title">Encontro de Departamentos</div>
+          <div class="sched-time">15h00</div>
+          <div class="sched-desc">Atividades dos ministérios Jovens, Damas e Homens.</div>
+        </div>
+      </div>
+    </div>
+    <div class="schedule-cta">
+      <span class="btn btn-dark" data-page="contato">Ver calendário completo</span>
+    </div>
+  </div>
+
+  <!-- Location -->
+  <div class="location-section">
+    <div class="location-content">
+      <p class="section-label">Nossa localização</p>
+      <h2>Onde estamos</h2>
+      <div class="divider"></div>
+      <div class="location-detail">
+        <div class="loc-icon">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div class="loc-text">
+          <strong>Endereço</strong>
+          <span>Rua Tokuzo Terazaki, 142<br>Vila Urupês, Suzano – SP<br>CEP: 08610-360</span>
+        </div>
+      </div>
+      <div class="location-detail">
+        <div class="loc-icon">
+          <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <div class="loc-text">
+          <strong>Secretaria</strong>
+          <span>Segunda a Sexta, 09h às 17h</span>
+        </div>
+      </div>
+      <span class="btn btn-dark" data-page="contato">Como chegar</span>
+    </div>
+    <div class="map-placeholder">
+      <div class="map-grid"></div>
+      <div class="map-pin">
+        <svg viewBox="0 0 24 24" style="width:14px;height:14px;stroke:var(--gold);fill:none;stroke-width:2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        AD Vila Urupês
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA Banner -->
+  <div class="cta-banner">
+    <h2>Venha nos visitar e fazer parte dessa família</h2>
+    <p>Há sempre um lugar para você. Entre em contato para saber mais sobre nossos grupos e como se envolver.</p>
+    <div class="cta-buttons">
+      <span class="btn btn-primary" data-page="contato">Entrar em contato</span>
+      <span class="btn btn-outline" data-page="pastor">Falar com o Pastor</span>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3>AD <span>Vila Urupês</span></h3>
+          <p>"Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito..." — João 3:16</p>
+          <div class="footer-socials" style="margin-top:16px;">
+            <span class="social-btn">in</span>
+            <span class="social-btn">ig</span>
+            <span class="social-btn">yt</span>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Navegação</h4>
+            <ul>
+              <li data-page="home">Home</li>
+              <li data-page="credo">Nosso Credo</li>
+              <li data-page="pastor">Pastor Presidente</li>
+              <li data-page="pastores">Pastores</li>
+              <li data-page="noticias">Notícias</li>
+              <li data-page="contato">Contato</li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contato</h4>
+            <ul>
+              <li>secretaria@advilaurupes.com.br</li>
+              <li>(11) 4748-0000</li>
+              <li>Rua Tokuzo Terazaki, 142</li>
+              <li>Vila Urupês, Suzano – SP</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2025 Assembleia de Deus Vila Urupês. Todos os direitos reservados.</span>
+        <div class="footer-legal">
+          <span>Privacidade</span>
+          <span>Termos de Uso</span>
+          <span class="bold" data-page="contato">Dízimos e Ofertas</span>
+          <span data-page="contato">Secretaria</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</section>
+
+<!-- ================================================
+     PAGE: NOSSO CREDO
+     ================================================ -->
+<section id="page-credo" class="page">
+
+  <div class="page-hero">
+    <p class="section-label">Doutrina Bíblica</p>
+    <h1>Nosso credo</h1>
+    <p>Assim que cremos</p>
+  </div>
+
+  <div class="credo-section">
+    <!-- 01 -->
+    <div class="credo-item">
+      <div class="credo-number">01</div>
+      <div class="credo-content">
+        <h3>A Bíblia Sagrada</h3>
+        <p>Cremos na inspiração divina verbal e plenária da Bíblia Sagrada, única regra infalível de fé e conduta para a vida e o caráter cristão.</p>
+        <p>A Palavra de Deus é viva e eficaz, servindo como a âncora suprema de nossa comunidade, preservada através dos séculos para iluminar o caminho do homem.</p>
+      </div>
+    </div>
+
+    <!-- 02 -->
+    <div class="credo-item">
+      <div class="credo-number">02</div>
+      <div class="credo-content">
+        <h3>A Trindade Santa</h3>
+        <p>Cremos em um único Deus eterno que existe em três Pessoas distintas e iguais em essência e atributos.</p>
+        <div class="trinity-cards">
+          <div class="trinity-card">
+            <h4>O Pai</h4>
+            <p>Criador de todas as coisas, eterno e onipotente em Seu amor.</p>
+          </div>
+          <div class="trinity-card">
+            <h4>O Filho</h4>
+            <p>Jesus Cristo, o Verbo encarnado, nosso único Salvador e Senhor.</p>
+          </div>
+          <div class="trinity-card">
+            <h4>O Espírito Santo</h4>
+            <p>O Consolador que convence o mundo do pecado e nos guia na verdade.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 03 -->
+    <div class="credo-item">
+      <div class="credo-number">03</div>
+      <div class="credo-content">
+        <h3>A Salvação</h3>
+        <p>Cremos na salvação pela graça, mediante a fé no sacrifício vicário de Cristo. O arrependimento é o primeiro passo para uma nova vida em comunhão com o Pai.</p>
+        <div class="scripture-quote">
+          <p>"Porque pela graça sois salvos, por meio da fé; e isto não vem de vós, é dom de Deus." — Efésios 2:8</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 04 -->
+    <div class="credo-item">
+      <div class="credo-number">04</div>
+      <div class="credo-content">
+        <h3>A Vida Eterna</h3>
+        <p>Cremos na segunda vinda de Cristo, na ressurreição dos mortos e no julgamento final. A esperança da vida eterna com Deus é o que nos motiva a viver em santidade e amor fraternal todos os dias.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="credo-cta">
+    <div class="sparkles">✦</div>
+    <h2>Quer conhecer mais sobre nossa fé?</h2>
+    <p>Nossas portas estão abertas para receber você e sua família em nossos cultos de doutrina e adoração.</p>
+    <div class="credo-cta-btns">
+      <span class="btn btn-outline" data-page="contato">Visite-nos</span>
+      <span class="btn btn-primary" data-page="contato">Falar com um Pastor</span>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3>AD <span>Vila Urupês</span></h3>
+          <p>"Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito..." — João 3:16</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Páginas</h4>
+            <ul>
+              <li data-page="home">Home</li>
+              <li data-page="pastor">Pastor Presidente</li>
+              <li data-page="pastores">Pastores</li>
+              <li data-page="noticias">Notícias</li>
+              <li data-page="contato">Contato</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2025 Assembleia de Deus Vila Urupês. Todos os direitos reservados.</span>
+        <div class="footer-legal">
+          <span>Privacidade</span>
+          <span>Termos de Uso</span>
+          <span class="bold">Dízimos e Ofertas</span>
+          <span>Secretaria</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</section>
+
+<!-- ================================================
+     PAGE: PASTOR PRESIDENTE
+     ================================================ -->
+<section id="page-pastor" class="page">
+
+  <div class="pastor-hero">
+    <p class="section-label">Liderança Geral</p>
+    <h1>Pastor Presidente</h1>
+  </div>
+
+  <div class="pastor-main">
+    <div class="pastor-photo-card">
+      <div class="pastor-photo">
+        <div class="pastor-silhouette"></div>
+      </div>
+      <div class="pastor-name">José Wellington Bezerra da Costa</div>
+      <div class="pastor-role">Pastor Presidente</div>
+      <p class="pastor-bio-short">Nascido em 14 de outubro de 1934, o Pastor José Wellington Bezerra da Costa é um ícone da fé pentecostal no Brasil, liderando com integridade e visão espiritual por décadas.</p>
+      <div class="pastor-meta">
+        <div class="pastor-meta-item">
+          <label>Ordenação</label>
+          <span>Meados de 1960</span>
+        </div>
+        <div class="pastor-meta-item">
+          <label>Base Ministerial</label>
+          <span>São Paulo – SP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="pastor-content">
+      <p>O Pastor José Wellington Bezerra da Costa converteu-se ao Evangelho em 1953, sendo batizado nas águas e no Espírito Santo no mesmo ano. Desde então, sua trajetória tem sido marcada por um compromisso inabalável com a sã doutrina e o crescimento da Igreja de Cristo.</p>
+
+      <div class="pastor-quote">
+        <p>"Nossa missão é apascentar o rebanho de Deus com amor, verdade e a unção que vem do alto."</p>
+      </div>
+
+      <p>Eleito presidente da Convenção Geral das Assembleias de Deus no Brasil (CGADB) em diversas gestões, o Pastor José Wellington é reconhecido internacionalmente como uma das vozes mais respeitadas do protestantismo mundial, servindo também como membro do Comitê Executivo da Fraternidade Mundial das Assembleias de Deus.</p>
+
+      <p>Sob sua liderança, a igreja tem experimentado uma expansão missionária sem precedentes, fundamentada na educação teológica e na assistência social. Seu ministério em Vila Urupês reflete o mesmo cuidado e fervor espiritual que caracterizam sua vida pública.</p>
+
+      <p>Casado com a saudosa irmã Wanda Freire da Costa, formou uma família dedicada ao serviço ministerial, sendo pai de líderes que continuam o legado de fé e serviço ao Reino de Deus. Sua vida é um testemunho vivo de dedicação, humildade e autoridade espiritual.</p>
+
+      <div class="pastor-highlights">
+        <div class="highlight-card">
+          <div class="hl-icon">📖</div>
+          <div>
+            <div class="hl-title">Autoridade Teológica</div>
+            <div class="hl-desc">Autor de diversas obras fundamentais para o estudo bíblico assembleiano.</div>
+          </div>
+        </div>
+        <div class="highlight-card dark">
+          <div class="hl-icon">🌍</div>
+          <div>
+            <div class="hl-title">Legado Missionário</div>
+            <div class="hl-desc">Incentivador de projetos de evangelização em todos os continentes.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3>AD <span>Vila Urupês</span></h3>
+          <p>"Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito..." — João 3:16</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Páginas</h4>
+            <ul>
+              <li data-page="home">Home</li>
+              <li data-page="credo">Nosso Credo</li>
+              <li data-page="pastores">Pastores</li>
+              <li data-page="noticias">Notícias</li>
+              <li data-page="contato">Contato</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2025 Assembleia de Deus Vila Urupês.</span>
+        <div class="footer-legal">
+          <span>Privacidade</span>
+          <span>Termos de Uso</span>
+          <span class="bold">Dízimos e Ofertas</span>
+          <span data-page="contato">Secretaria</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</section>
+
+<!-- ================================================
+     PAGE: PASTORES
+     ================================================ -->
+<section id="page-pastores" class="page">
+
+  <div class="page-hero">
+    <p class="section-label">Corpo Ministerial</p>
+    <h1>Pastores</h1>
+  </div>
+
+  <div class="pastores-section">
+    <p>Organização da Igreja composta por pastores, líderes e demais funcionários que dedicam suas vidas ao serviço do Reino e ao pastoreio das almas.</p>
+
+    <div class="pastores-grid">
+      <!-- Pastor 1 -->
+      <div class="pastor-card">
+        <div class="pastor-card-img">
+          <div class="pastor-card-img-silhouette"></div>
+        </div>
+        <div class="pastor-card-body">
+          <h3>José Wellington Bezerra da Costa</h3>
+          <div class="pastor-card-role">Pastor Presidente</div>
+          <div class="pastor-contact">
+            <div class="pastor-contact-item">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              secretaria@advilaurupes.com.br
+            </div>
+            <div class="pastor-contact-item">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.68A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+              (11) 4748-0000
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pastor 2 -->
+      <div class="pastor-card">
+        <div class="pastor-card-img" style="background: var(--navy-mid);">
+          <div class="pastor-card-img-silhouette"></div>
+        </div>
+        <div class="pastor-card-body">
+          <h3>José Wellington Costa Junior</h3>
+          <div class="pastor-card-role">Pastor Vice-Presidente</div>
+          <div class="pastor-contact">
+            <div class="pastor-contact-item">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              presidencia@conamad.com.br
+            </div>
+            <div class="pastor-contact-item">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.68A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+              (11) 4748-0001
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pastor 3 -->
+      <div class="pastor-card">
+        <div class="pastor-card-img" style="background: #1a3550;">
+          <div class="pastor-card-img-silhouette"></div>
+        </div>
+        <div class="pastor-card-body">
+          <h3>Saulo Marafon</h3>
+          <div class="pastor-card-role">Pastor Setorial – Suzano</div>
+          <div class="pastor-contact">
+            <div class="pastor-contact-item">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              setor.suzano@advilaurupes.com.br
+            </div>
+            <div class="pastor-contact-item">
+              <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Setor 12 – Suzano
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pastor 4 -->
+      <div class="pastor-card">
+        <div class="pastor-card-img" style="background: var(--gray-300);">
+          <div class="pastor-card-img-silhouette"></div>
+        </div>
+        <div class="pastor-card-body">
+          <h3>Rivaldo Freire</h3>
+          <div class="pastor-card-role">Pastor Local – Urupês</div>
+          <div class="pastor-contact">
+            <div class="pastor-contact-item">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              local.urupes@advilaurupes.com.br
+            </div>
+            <div class="pastor-contact-item">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.68A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+              (11) 4748-0002
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Empty slot 1 -->
+      <div class="pastor-card empty">
+        <div class="empty-icon">👤</div>
+        <div class="empty-title">Novo Líder</div>
+        <p class="empty-desc">Em breve, novas lideranças estarão servindo em nossa comunidade.</p>
+      </div>
+
+      <!-- Empty slot 2 -->
+      <div class="pastor-card empty">
+        <div class="empty-icon">👤</div>
+        <div class="empty-title">Novo Líder</div>
+        <p class="empty-desc">Expandindo o ministério para melhor servir ao corpo de Cristo.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3>AD <span>Vila Urupês</span></h3>
+          <p>"Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito..." — João 3:16</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Páginas</h4>
+            <ul>
+              <li data-page="home">Home</li>
+              <li data-page="credo">Nosso Credo</li>
+              <li data-page="pastor">Pastor Presidente</li>
+              <li data-page="noticias">Notícias</li>
+              <li data-page="contato">Contato</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2025 Assembleia de Deus Vila Urupês.</span>
+        <div class="footer-legal">
+          <span>Privacidade</span>
+          <span>Termos de Uso</span>
+          <span class="bold">Dízimos e Ofertas</span>
+          <span data-page="contato">Secretaria</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</section>
+
+<!-- ================================================
+     PAGE: NOTÍCIAS
+     ================================================ -->
+<section id="page-noticias" class="page">
+
+  <div class="page-hero noticias-hero">
+    <p class="section-label">Comunicados Oficiais</p>
+    <h1>Notícias</h1>
+    <p style="color:rgba(255,255,255,0.6);font-family:'DM Sans',sans-serif;font-size:1rem;margin-top:12px;max-width:480px;">Acompanhe as últimas notícias, eventos e as transformações da nossa comunidade em Vila Urupês.</p>
+  </div>
+
+  <div style="padding: 60px 48px; background: var(--cream);">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:32px;">
+      <h2 style="font-family:var(--font-display);font-size:1.8rem;font-weight:700;color:var(--navy);">Todas as notícias</h2>
+      <div class="filter-tabs">
+        <span class="filter-tab active">Recentes</span>
+        <span class="filter-tab">Eventos</span>
+        <span class="filter-tab">Ministérios</span>
+      </div>
+    </div>
+
+    <div class="noticias-grid">
+      <!-- Card 1 -->
+      <div class="noticia-card">
+        <div class="noticia-img">
+          <div class="noticia-img-pattern"></div>
+        </div>
+        <div class="noticia-body">
+          <div class="noticia-meta">
+            <span class="news-tag">Comunidade</span>
+            <span class="news-date">15 Mar 2024</span>
+          </div>
+          <h3>Celebração de Aniversário do Coral Louvor Eterno</h3>
+          <p>Uma noite memorável de adoração e gratidão marcou os 25 anos de dedicação do nosso coral. Membros de todas as...</p>
+          <span class="read-more">Ler notícia completa →</span>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="noticia-card">
+        <div class="noticia-img" style="background: var(--navy-mid);">
+          <div class="noticia-img-pattern"></div>
+        </div>
+        <div class="noticia-body">
+          <div class="noticia-meta">
+            <span class="news-tag">Doutrina</span>
+            <span class="news-date">12 Mar 2024</span>
+          </div>
+          <h3>Nova Série de Estudos Bíblicos: Fundamentos da Fé</h3>
+          <p>Iniciamos esta semana uma jornada profunda pelas escrituras. Os encontros ocorrerão todas as terças-feiras no...</p>
+          <span class="read-more">Ler notícia completa →</span>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="noticia-card">
+        <div class="noticia-img" style="background: #1a3047;">
+          <div class="noticia-img-pattern"></div>
+        </div>
+        <div class="noticia-body">
+          <div class="noticia-meta">
+            <span class="news-tag">Social</span>
+            <span class="news-date">08 Mar 2024</span>
+          </div>
+          <h3>Ação Social Vila Urupês Beneficia 200 Famílias</h3>
+          <p>Nosso departamento de assistência social realizou mais uma entrega de cestas básicas e agasalhos para as...</p>
+          <span class="read-more">Ler notícia completa →</span>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="noticia-card">
+        <div class="noticia-img" style="background: #0e2035;">
+          <div class="noticia-img-pattern"></div>
+        </div>
+        <div class="noticia-body">
+          <div class="noticia-meta">
+            <span class="news-tag">Juventude</span>
+            <span class="news-date">05 Mar 2024</span>
+          </div>
+          <h3>Inscrições Abertas para o Retiro 'Geração Eleita'</h3>
+          <p>Estão abertas as vagas para o nosso retiro anual de jovens. Serão três dias de imersão espiritual: palestras impactant...</p>
+          <span class="read-more">Ler notícia completa →</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pagination -->
+    <div class="pagination">
+      <span class="page-num active">1</span>
+      <span class="page-num">2</span>
+      <span class="page-num">3</span>
+      <span class="page-arrow">›</span>
+    </div>
+  </div>
+
+  <!-- Newsletter -->
+  <div class="newsletter-section">
+    <h2>Receba nossas atualizações</h2>
+    <p>Cadastre seu e-mail para receber boletins informativos sobre cultos, eventos e novidades da nossa igreja.</p>
+    <form class="newsletter-form" id="newsletter-form">
+      <input type="email" class="newsletter-input" placeholder="Seu melhor e-mail" required />
+      <button type="submit" class="newsletter-btn">Inscrever-se</button>
+    </form>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3>AD <span>Vila Urupês</span></h3>
+          <p>"Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito..." — João 3:16</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Páginas</h4>
+            <ul>
+              <li data-page="home">Home</li>
+              <li data-page="credo">Nosso Credo</li>
+              <li data-page="pastor">Pastor Presidente</li>
+              <li data-page="pastores">Pastores</li>
+              <li data-page="contato">Contato</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2025 Assembleia de Deus Vila Urupês.</span>
+        <div class="footer-legal">
+          <span>Privacidade</span>
+          <span>Termos de Uso</span>
+          <span class="bold">Dízimos e Ofertas</span>
+          <span data-page="contato">Secretaria</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</section>
+
+<!-- ================================================
+     PAGE: CONTATO
+     ================================================ -->
+<section id="page-contato" class="page">
+
+  <div class="page-hero">
+    <p class="section-label">Entre em Contato</p>
+    <h1>Contato</h1>
+    <p>Fale conosco. Estamos aqui para ouvir você, orar por suas necessidades e caminhar juntos na fé.</p>
+  </div>
+
+  <div class="contato-section">
+    <!-- Form -->
+    <div class="contact-form-card">
+      <h3>Envie sua mensagem</h3>
+      <form id="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Nome</label>
+            <input type="text" class="form-input" placeholder="Seu nome completo" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label">E-mail</label>
+            <input type="email" class="form-input" placeholder="exemplo@email.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Assunto</label>
+          <select class="form-select">
+            <option>Informações Gerais</option>
+            <option>Quero conhecer a igreja</option>
+            <option>Pedido de oração</option>
+            <option>Dízimos e Ofertas</option>
+            <option>Casamento / Aconselhamento</option>
+            <option>Outros</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Mensagem</label>
+          <textarea class="form-textarea" placeholder="Como podemos ajudar?" required></textarea>
+        </div>
+        <button type="submit" class="form-submit">Enviar mensagem ➤</button>
+      </form>
+    </div>
+
+    <!-- Info -->
+    <div class="contact-info">
+      <div class="contact-info-card">
+        <h4>AD Belém</h4>
+        <p class="sub">Setor de Suzano</p>
+        <div class="info-row">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="info-text">
+            <strong>Endereço</strong>
+            <span>Rua Tokuzo Terazaki, 142<br>Vila Urupês – Suzano/SP</span>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.68A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+          </div>
+          <div class="info-text">
+            <strong>Telefone</strong>
+            <span>(11) 1111-1111</span>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div class="info-text">
+            <strong>E-mail</strong>
+            <span>contato@advilaurupes.com.br</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="horarios-card">
+        <h4>Horários de Culto</h4>
+        <div class="horario-row">
+          <span class="horario-day">Domingo</span>
+          <span class="horario-time">09h e 18h</span>
+        </div>
+        <div class="horario-row">
+          <span class="horario-day">Terça-feira</span>
+          <span class="horario-time">19h30</span>
+        </div>
+        <div class="horario-row">
+          <span class="horario-day">Quinta-feira</span>
+          <span class="horario-time">19h30</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Map Placeholder -->
+  <div class="map-section">
+    <div class="map-bg-grid"></div>
+    <div class="map-pin">
+      <svg viewBox="0 0 24 24" style="width:14px;height:14px;stroke:var(--gold);fill:none;stroke-width:2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      AD Vila Urupês — Rua Tokuzo Terazaki, 142
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3>AD <span>Vila Urupês</span></h3>
+          <p>"Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito..." — João 3:16</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Páginas</h4>
+            <ul>
+              <li data-page="home">Home</li>
+              <li data-page="credo">Nosso Credo</li>
+              <li data-page="pastor">Pastor Presidente</li>
+              <li data-page="pastores">Pastores</li>
+              <li data-page="noticias">Notícias</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2025 Assembleia de Deus Vila Urupês.</span>
+        <div class="footer-legal">
+          <span>Privacidade</span>
+          <span>Termos de Uso</span>
+          <span class="bold">Dízimos e Ofertas</span>
+          <span>Secretaria</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</section>
+
+<script src="./src/js/script.js"></script>
+</body>
+</html>
+
